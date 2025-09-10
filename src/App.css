@@ -1,0 +1,44 @@
+.app {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  min-height: 90vh;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0066cc;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.controls input,
+.controls select {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.user-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.user-card h3 {
+  margin-bottom: 10px;
+  color: #333;
+}

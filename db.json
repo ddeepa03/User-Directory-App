@@ -1,0 +1,7 @@
+{
+  "userlist": [
+    { "id": 1, "name": "Alice", "role": "Developer", "status": "active", "joined": "2025-01-01" },
+    { "id": 2, "name": "Bob", "role": "End User", "status": "inactive", "joined": "2025-02-15" },
+    { "id": 3, "name": "Charlie", "role": "System Administrator", "status": "active", "joined": "2025-03-10" }
+  ]
+}
